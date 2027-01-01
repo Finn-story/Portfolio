@@ -1,13 +1,13 @@
 - **English** | [简体中文](README.zh-CN.md)
 
-  # The Fixies: Fix-It Rush
+  # Fix-It Rush
 
   > A two-player co-op 3D puzzle/action demo about tiny Fixies who inspect faulty electrical equipment, enter the wire world, control current, clear Rusty enemies, and restore the real world.
   >
 
   ## Overview
 
-  **The Fixies: Fix-It Rush** is built around two-player cooperation. The core experience moves from “finding faults” in the real world to “reading circuits, controlling current, and clearing rust” inside the microscopic electrical world.
+  **Fix-It Rush** is built around two-player cooperation. The core experience moves from “finding faults” in the real world to “reading circuits, controlling current, and clearing rust” inside the microscopic electrical world.
 
   ## Inspiration
 
@@ -62,14 +62,14 @@
 
   ## Documentation
 
-  Design documents live in `The Fixies_Fix-It Rush Documents/`:
+  Design documents live in `Fix-It Rush Documents/`:
 
-  - [Game Save System](<The Fixies_Fix-It Rush Documents/0_GameSaveSystem.pdf>)
-  - [Dual Target Camera](<The Fixies_Fix-It Rush Documents/1_DualTargetCamera.pdf>)
-  - [Core Gameplay Loop and Player Experience](<The Fixies_Fix-It Rush Documents/2_Core Gameplay Loop and Player Experience.pdf>)
-  - [MultiPlayer Input System](<The Fixies_Fix-It Rush Documents/3_MultiPlayer InputSystem.pdf>)
-  - [PlayerToolkit System](<The Fixies_Fix-It Rush Documents/5_PlayerToolkit System.pdf>)
-  - [Dialogue System and Tips](<The Fixies_Fix-It Rush Documents/6_DialogueSystem and Tips.pdf>)
-  - [Final Battle Design](<The Fixies_Fix-It Rush Documents/7_Final Battle Design.pdf>)
-  - **[Game Phases and Design](<The Fixies_Fix-It Rush Documents/✨8_Game Phases and Design.pdf>)**
-  - [Development Process](<The Fixies_Fix-It Rush Documents/Development Process.md>)
+  - [Game Save System](<Fix-It Rush Documents/0_GameSaveSystem.pdf>)
+  - [Dual Target Camera](<Fix-It Rush Documents/1_DualTargetCamera.pdf>)
+  - [Core Gameplay Loop and Player Experience](<Fix-It Rush Documents/2_Core Gameplay Loop and Player Experience.pdf>)
+  - [MultiPlayer Input System](<Fix-It Rush Documents/3_MultiPlayer InputSystem.pdf>)
+  - [PlayerToolkit System](<Fix-It Rush Documents/5_PlayerToolkit System.pdf>)
+  - [Dialogue System and Tips](<Fix-It Rush Documents/6_DialogueSystem and Tips.pdf>)
+  - [Final Battle Design](<Fix-It Rush Documents/7_Final Battle Design.pdf>)
+  - **[Game Phases and Design](<Fix-It Rush Documents/✨8_Game Phases and Design.pdf>)**
+  - [Development Process](<Fix-It Rush Documents/Development Process.md>)

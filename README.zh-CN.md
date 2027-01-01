@@ -1,13 +1,13 @@
 [English](README.md) | **简体中文**
 
-# The Fixies: Fix-It Rush
+# Fix-It Rush
 
 > 一款双人合作 3D 解谜/动作 Demo：玩家扮演小小的 Fixies，检查故障电气设备，进入电线内部世界，控制电流、清理 Rusty ，并回到现实世界继续维护设备。
 >
 
 ## 项目概述
 
-**The Fixies: Fix-It Rush** 以双人合作为核心。核心体验从现实世界中的“发现故障”，延伸到微观电气世界中的“读电路、控电流、清锈蚀”。
+**Fix-It Rush** 以双人合作为核心。核心体验从现实世界中的“发现故障”，延伸到微观电气世界中的“读电路、控电流、清锈蚀”。
 
 ## 灵感来源
 
@@ -60,14 +60,14 @@
 
 ## 文档索引
 
-设计文档位于 `The Fixies_Fix-It Rush Documents/`：
+设计文档位于 `Fix-It Rush Documents/`：
 
-- [存档系统](<The Fixies_Fix-It Rush Documents/0_GameSaveSystem.pdf>)
-- [双目标相机](<The Fixies_Fix-It Rush Documents/1_DualTargetCamera.pdf>)
-- [核心玩法循环与玩家体验](<The Fixies_Fix-It Rush Documents/2_Core Gameplay Loop and Player Experience.pdf>)
-- [多人输入系统](<The Fixies_Fix-It Rush Documents/3_MultiPlayer InputSystem.pdf>)
-- [PlayerToolkit 系统](<The Fixies_Fix-It Rush Documents/5_PlayerToolkit System.pdf>)
-- [对话系统与提示](<The Fixies_Fix-It Rush Documents/6_DialogueSystem and Tips.pdf>)
-- [最终战设计](<The Fixies_Fix-It Rush Documents/7_Final Battle Design.pdf>)
-- **[游戏阶段与设计](<The Fixies_Fix-It Rush Documents/✨8_Game Phases and Design.pdf>)**
-- [开发流程](<The Fixies_Fix-It Rush Documents/Development Process.md>)
+- [存档系统](<Fix-It Rush Documents/0_GameSaveSystem.pdf>)
+- [双目标相机](<Fix-It Rush Documents/1_DualTargetCamera.pdf>)
+- [核心玩法循环与玩家体验](<Fix-It Rush Documents/2_Core Gameplay Loop and Player Experience.pdf>)
+- [多人输入系统](<Fix-It Rush Documents/3_MultiPlayer InputSystem.pdf>)
+- [PlayerToolkit 系统](<Fix-It Rush Documents/5_PlayerToolkit System.pdf>)
+- [对话系统与提示](<Fix-It Rush Documents/6_DialogueSystem and Tips.pdf>)
+- [最终战设计](<Fix-It Rush Documents/7_Final Battle Design.pdf>)
+- **[游戏阶段与设计](<Fix-It Rush Documents/✨8_Game Phases and Design.pdf>)**
+- [开发流程](<Fix-It Rush Documents/Development Process.md>)
